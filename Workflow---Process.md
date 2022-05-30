@@ -51,13 +51,12 @@ They are variables use to transfer information across actions.
 
 # Actions
 Actions are the handlers of execution, they will call a sequence of functions.
-
 <img width="274" alt="image" src="https://user-images.githubusercontent.com/2314889/171014820-cf5636e5-d25f-41f7-802b-8cf66232051e.png">
 
-<img width="890" alt="image" src="https://user-images.githubusercontent.com/2314889/171015505-15ae0c6d-7a27-45a7-8dc1-d53550f56c8b.png">
 
 # Actions Functions
 They will execute a specific routine as mathematical operations (sum, multiplication, etc), string operations (concatenate, trim, etc), loops (foreach), send notifications (email, sms, push), database manipulation (select, insert, update, delete), save message in queue.
+<img width="890" alt="image" src="https://user-images.githubusercontent.com/2314889/171015505-15ae0c6d-7a27-45a7-8dc1-d53550f56c8b.png">
 
 # Database Manipulator - DTO
 This is the Data Transfer Object to pass values across actions.
