@@ -43,6 +43,11 @@ Step is a sequence of actions / routines with a beginning from persisted states 
 
 <img width="320" alt="image" src="https://user-images.githubusercontent.com/2314889/171014605-8edb7a46-de5c-40d0-a941-b390b8788c7f.png">
 
+# Process Step Variables
+They are variables use to transfer information across actions.
+<img width="903" alt="image" src="https://user-images.githubusercontent.com/2314889/171015262-e2ad3b06-50e4-40cd-8199-821d38ae69c5.png">
+
+
 
 # Actions
 Actions are as functions or handlers, they will execute a specific routine as mathematical operations (sum, multiplication, etc), string operations (concatenate, trim, etc), loops (foreach), send notifications (email, sms, push), database manipulation (select, insert, update, delete), save message in queue.
