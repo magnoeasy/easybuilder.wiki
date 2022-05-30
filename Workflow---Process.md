@@ -1,3 +1,5 @@
+Process can only be create and maintain through the Builder project (Project One) by the Easy' team.
+
 # Process
 Process is an instance of a Process Template. Example: hiring process of John Doe, buying process of a new car.
 
@@ -27,6 +29,8 @@ Process is a representation of a whole sequence of steps.
 Example: hiring process, purchase, new quote.
 
 <img width="461" alt="image" src="https://user-images.githubusercontent.com/2314889/171013401-a910a9eb-f10a-4d12-ac48-b8bf7cb188a1.png">
+
+<img width="452" alt="image" src="https://user-images.githubusercontent.com/2314889/171013570-b6b6ae84-8d12-4808-8526-a15bd34a3a04.png">
 
 
 # Process Template - Version
