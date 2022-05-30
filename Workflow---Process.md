@@ -27,10 +27,8 @@ Step: Receive the resume - 2022-05-30 11:25
 # Process Template
 Process is a representation of a whole sequence of steps. 
 Example: hiring process, purchase, new quote.
-
-<img width="461" alt="image" src="https://user-images.githubusercontent.com/2314889/171013401-a910a9eb-f10a-4d12-ac48-b8bf7cb188a1.png">
-
-<img width="452" alt="image" src="https://user-images.githubusercontent.com/2314889/171013570-b6b6ae84-8d12-4808-8526-a15bd34a3a04.png">
+ 
+<img width="717" alt="image" src="https://user-images.githubusercontent.com/2314889/171014265-bf157859-87bf-4159-976b-aabdc3b83027.png">
 
 
 # Process Template - Version
