@@ -67,7 +67,10 @@ Process Step Variable Output - variable that receives the result from an action 
 # Database Manipulator - DTO
 This is the Data Transfer Object to pass values across actions.
 
- 
+# Workflow Function
+They are the implementation of functions inside the workflow. (Insert, update, delete, select first, sum, multiplication, trim, concatenate) 
+<img width="899" alt="image" src="https://user-images.githubusercontent.com/2314889/171016773-8202e107-49e9-4b7e-bee5-b0078d08e65d.png">
+
 
 
   
