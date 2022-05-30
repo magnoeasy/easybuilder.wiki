@@ -36,6 +36,8 @@ To keep the state of past processes, we have version, in this way only new proce
 This is necessary, because if you add a new requirement to a process, old process will start to trigger the new requirements without the possibility to comply to them.
 Example: require a new document in a hiring process. This would trigger the requirement of the new document to all previously process. 
 
+<img width="402" alt="image" src="https://user-images.githubusercontent.com/2314889/171014394-5486fef2-7d76-4358-80c5-86baf5b8cec8.png">
+
 
 # Step 
 Step is a sequence of actions / routines with a beginning from persisted states (queue, database) or from a form submission. Steps will never exchange data between them, the only way that a step send or receive information to/from another step is through a persistent way (queue, database).
