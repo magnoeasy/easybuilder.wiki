@@ -15,6 +15,7 @@ Steps:
 Keeps the log of events when each step was triggered / completed.
 
 Process: hiring John Doe
+
 Step: Receive the resume - 2022-05-30 11:25
 
 
