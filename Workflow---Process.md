@@ -62,6 +62,8 @@ This is something to revisit to see if still valid.
 They will execute a specific routine as mathematical operations (sum, multiplication, etc), string operations (concatenate, trim, etc), loops (foreach), send notifications (email, sms, push), database manipulation (select, insert, update, delete), save message in queue.
 <img width="890" alt="image" src="https://user-images.githubusercontent.com/2314889/171015505-15ae0c6d-7a27-45a7-8dc1-d53550f56c8b.png">
 
+Process Step Variable Output - variable that receives the result from an action function.
+
 # Database Manipulator - DTO
 This is the Data Transfer Object to pass values across actions.
 
