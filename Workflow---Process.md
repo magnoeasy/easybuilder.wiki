@@ -28,7 +28,9 @@ Example: hiring process, purchase, new quote.
 
 
 # Process Template - Version
-To keep the state of past processes, we have version, in this way only new process will inherit the new rules.
+To keep the state of past processes, we have version, in this way only new process will inherit the new rules. 
+This is necessary, because if you add a new requirement to a process, old process would start to trigger the new requirements without the possibility to comply to them.
+Example: require a new document in a hiring process. This would trigger the requirement of the new document to all previously process. 
 
 
 #Step 
