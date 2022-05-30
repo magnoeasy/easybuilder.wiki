@@ -2,6 +2,7 @@
 Process is an instance of a Process Template. Example: hiring process of John Doe, buying process of a new car.
 
 Process: hiring John Doe
+
 Steps: 
 * Receive the resume
 * Schedule the interview
