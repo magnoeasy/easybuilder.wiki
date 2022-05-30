@@ -33,7 +33,13 @@ This is necessary, because if you add a new requirement to a process, old proces
 Example: require a new document in a hiring process. This would trigger the requirement of the new document to all previously process. 
 
 
-#Step 
-Step is a sequence of actions / routines with a beginning and end on persisted states (queue, database).
+# Step 
+Step is a sequence of actions / routines with a beginning from persisted states (queue, database) or from a form submission. Steps will never exchange data between them, the only way that a step send or receive information to/from another step is through a persistent way (queue, database).
+
+# Actions
+Actions are as functions or handlers, they will execute a specific routine as collect the first result, mathematical operations (sum, multiplication, etc), string operations (concatenate, trim, etc), loops (foreach), send notifications (email, sms, push), database manipulation (select, insert, update, delete), save message in queue.
+
+ 
+
 
   
