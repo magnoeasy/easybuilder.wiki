@@ -42,6 +42,8 @@ Example: require a new document in a hiring process. This would trigger the requ
 # Step 
 Step is a sequence of actions / routines with a beginning from persisted states (queue, database) or from a form submission. Steps will never exchange data between them, the only way that a step send or receive information to/from another step is through a persistent way (queue, database).
 
+<img width="320" alt="image" src="https://user-images.githubusercontent.com/2314889/171014605-8edb7a46-de5c-40d0-a941-b390b8788c7f.png">
+
 
 # Actions
 Actions are as functions or handlers, they will execute a specific routine as mathematical operations (sum, multiplication, etc), string operations (concatenate, trim, etc), loops (foreach), send notifications (email, sms, push), database manipulation (select, insert, update, delete), save message in queue.
