@@ -50,7 +50,10 @@ They are variables use to transfer information across actions.
 
 
 # Actions
-Actions are the handlers of execution, they will call a sequence of functions. This class was made to manage events from forms. Example: send an email when a new record is made.
+Actions are the handlers of execution, they will call a sequence of functions. 
+
+This class was made to manage events from forms. Example: send an email when a new record is made. 
+This is something to revisit to see if still valid.
 
 <img width="274" alt="image" src="https://user-images.githubusercontent.com/2314889/171014820-cf5636e5-d25f-41f7-802b-8cf66232051e.png">
 
