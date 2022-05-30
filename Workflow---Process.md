@@ -66,6 +66,8 @@ Process Step Variable Output - variable that receives the result from an action 
 
 # Process Action Function Params
 
+# Workflow Database Manipulators
+Represent the SQL command
 
 # Database Manipulator - DTO
 This is the Data Transfer Object to pass values across actions.
