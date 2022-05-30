@@ -28,8 +28,7 @@ Step: Receive the resume - 2022-05-30 11:25
 Process is a representation of a whole sequence of steps. 
 Example: hiring process, purchase, new quote.
  
-<img width="717" alt="image" src="https://user-images.githubusercontent.com/2314889/171014265-bf157859-87bf-4159-976b-aabdc3b83027.png">
-
+<img width="418" alt="image" src="https://user-images.githubusercontent.com/2314889/171014694-7659899d-133f-424d-8c71-392ea21b6b43.png">
 
 # Process Template - Version
 To keep the state of past processes, we have version, in this way only new process will inherit the new rules. 
