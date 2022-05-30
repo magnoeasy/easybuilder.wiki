@@ -14,6 +14,10 @@ Steps:
 # Process History
 Keeps the log of events when each step was triggered / completed.
 
+Process: hiring John Doe
+Step: Receive the resume - 2022-05-30 11:25
+
+
 # Process Template
 Process is a representation of a whole sequence of steps. Example: hiring process, purchase, new quote.
 
