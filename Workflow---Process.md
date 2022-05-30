@@ -23,11 +23,12 @@ Step: Receive the resume - 2022-05-30 11:25
 
 
 # Process Template
-Process is a representation of a whole sequence of steps. Example: hiring process, purchase, new quote.
+Process is a representation of a whole sequence of steps. 
+Example: hiring process, purchase, new quote.
 
 
 # Process Template - Version
-
+To keep the state of past processes, we have version, in this way only new process will inherit the new rules.
 
 
 #Step 
