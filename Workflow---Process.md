@@ -11,6 +11,8 @@ Steps:
 * Documentation of hiring
 * Schedule start date
 
+# Process History
+Keeps the log of events when each step was triggered / completed.
 
 # Process Template
 Process is a representation of a whole sequence of steps. Example: hiring process, purchase, new quote.
