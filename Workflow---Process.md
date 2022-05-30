@@ -75,6 +75,8 @@ They are the implementation of functions inside the workflow. (Insert, update, d
 <img width="899" alt="image" src="https://user-images.githubusercontent.com/2314889/171016773-8202e107-49e9-4b7e-bee5-b0078d08e65d.png">
 
 ## Example - Sum
+<img width="887" alt="image" src="https://user-images.githubusercontent.com/2314889/171042179-d6876121-eafa-445d-95ae-855c2b05ac7a.png">
+
 <img width="896" alt="image" src="https://user-images.githubusercontent.com/2314889/171042087-23761f7c-ada1-46ec-a3b8-184895c129ba.png">
 
 
