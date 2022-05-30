@@ -1,4 +1,4 @@
-Process can only be create and maintain through the Builder project (Project One) by the Easy' team.
+Process can only be created and maintain through the Builder project (Project One) by the Easy' team.
 
 # Process
 Process is an instance of a Process Template. Example: hiring process of John Doe, buying process of a new car.
@@ -50,7 +50,8 @@ They are variables use to transfer information across actions.
 
 
 # Actions
-Actions are the handlers of execution, they will call a sequence of functions.
+Actions are the handlers of execution, they will call a sequence of functions. This class was made to manage events from forms. Example: send an email when a new record is made.
+
 <img width="274" alt="image" src="https://user-images.githubusercontent.com/2314889/171014820-cf5636e5-d25f-41f7-802b-8cf66232051e.png">
 
 
