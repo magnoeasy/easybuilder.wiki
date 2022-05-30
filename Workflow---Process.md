@@ -1,5 +1,21 @@
 # Process
+Process is an instance of a Process Template. Example: hiring process of John Doe, buying process of a new car.
+
+Process: hiring John Doe
+Steps: 
+* Receive the resume
+* Schedule the interview
+* Write the feedback
+* Decision about hiring / no hiring
+* Documentation of hiring
+* Schedule start date
+
+
+# Process Template
 Process is a representation of a whole sequence of steps. Example: hiring process, purchase, new quote.
+
+# Process Template - Version
+
 
 #Step 
 Step is a sequence of actions / routines with a beginning and end on persisted states (queue, database).
