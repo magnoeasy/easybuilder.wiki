@@ -47,6 +47,8 @@ Step is a sequence of actions / routines with a beginning from persisted states 
 # Actions
 Actions are as functions or handlers, they will execute a specific routine as mathematical operations (sum, multiplication, etc), string operations (concatenate, trim, etc), loops (foreach), send notifications (email, sms, push), database manipulation (select, insert, update, delete), save message in queue.
 
+<img width="274" alt="image" src="https://user-images.githubusercontent.com/2314889/171014820-cf5636e5-d25f-41f7-802b-8cf66232051e.png">
+
 
 # Database Manipulator - DTO
 This is the Data Transfer Object to pass values across actions.
