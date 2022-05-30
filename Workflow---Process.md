@@ -64,6 +64,9 @@ They will execute a specific routine as mathematical operations (sum, multiplica
 
 Process Step Variable Output - variable that receives the result from an action function.
 
+# Process Action Function Params
+
+
 # Database Manipulator - DTO
 This is the Data Transfer Object to pass values across actions.
 
