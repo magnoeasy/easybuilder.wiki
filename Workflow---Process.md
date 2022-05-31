@@ -82,11 +82,12 @@ They are the implementation of functions inside the workflow. (Insert, update, d
 <img width="896" alt="image" src="https://user-images.githubusercontent.com/2314889/171042087-23761f7c-ada1-46ec-a3b8-184895c129ba.png">
 
 # Workflow Database Manipulators
+Select, Update, Insert, Delete
 <img width="906" alt="image" src="https://user-images.githubusercontent.com/2314889/171064651-d5507462-5626-4608-95ea-6fdac9a68e65.png">
 
 
 # Workflow Database Manipulators Criterias
-
+SQL Where
 <img width="901" alt="image" src="https://user-images.githubusercontent.com/2314889/171064580-ce2a22ad-12b0-459a-bf09-9f5568c5062f.png">
 
 
